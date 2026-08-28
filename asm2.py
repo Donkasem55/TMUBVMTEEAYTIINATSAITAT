@@ -36,5 +36,6 @@ if __name__ == "__main__":
 		else:
 			o += x
 
-	print(o)
+	with open(out, "wb") as f:
+		f.write(bytes(o))
 	
